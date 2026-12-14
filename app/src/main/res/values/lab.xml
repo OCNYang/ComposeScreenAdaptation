@@ -1,0 +1,9 @@
+<resources>
+    <dimen name="page_padding">16dp</dimen>
+    <string name="width_source">默认宽度</string>
+    <string name="height_source">默认高度</string>
+    <string name="smallest_source">默认最小宽度</string>
+    <string name="orientation_source">竖屏（默认）</string>
+    <string name="day_mode">日间</string>
+    <color name="tide">#CFECE3</color>
+</resources>
